@@ -1,0 +1,5 @@
+{
+  "name": "Ramadan Incident Tracker",
+  "description": "An application to track, vote on, and predict the location of the first public incident during Ramadan in Turkey, based on public data sources.",
+  "requestFramePermissions": []
+}
